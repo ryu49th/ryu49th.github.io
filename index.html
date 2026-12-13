@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryu (Thanunnop Chukiattakul) · Robotics &amp; Embedded Systems</title>
+  <meta name="description" content="Portfolio of Thanunnop Chukiattakul (Ryu), a Computer Engineering &amp; Digital Technology student at Chulalongkorn University: robot manipulation, embedded systems, edge AI and full-stack web apps.">
+  <meta name="author" content="Thanunnop Chukiattakul">
+  <link rel="canonical" href="https://ryu49th.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ryu49th.github.io/">
+  <meta property="og:title" content="Ryu (Thanunnop Chukiattakul) · Robotics &amp; Embedded Systems">
+  <meta property="og:description" content="I build robots end to end: firmware, motion planning and state estimation, and the apps people use.">
+  <meta property="og:image" content="https://ryu49th.github.io/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Apply a saved theme before the page paints, so it never flashes.
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="#top" aria-label="Back to top">
+        <span class="logo-mark" aria-hidden="true"></span>ryu49th
+      </a>
+      <nav aria-label="Sections">
+        <ul class="nav">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#more">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Robotics · Embedded systems · <span class="nowrap">Full-stack</span></p>
+        <h1>Hi, I'm Ryu.</h1>
+        <p class="tagline">I build robots end to end.</p>
+        <p class="lead">
+          I'm Thanunnop Chukiattakul, a Computer Engineering &amp; Digital Technology (CEDT) student
+          at Chulalongkorn University. I work across the whole robot: firmware,
+          motion planning and state estimation, and the apps people use to talk to it.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn" href="https://github.com/ryu49th" rel="me">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/thanunnop-chukiattakul-b86715393/" rel="me">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn" href="https://github.com/ryu49th/ryu49th/blob/HEAD/resume.pdf">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+            Résumé
+          </a>
+        </div>
+      </div>
+
+      <aside class="spec" aria-label="Quick facts">
+        <p class="spec-title"><span>Spec sheet</span><span class="spec-dot" aria-hidden="true"></span></p>
+        <dl>
+          <div><dt>Name</dt><dd>Thanunnop C. (Ryu)</dd></div>
+          <div><dt>Study</dt><dd>CEDT, Chulalongkorn University</dd></div>
+          <div><dt>GPAX</dt><dd>3.7</dd></div>
+          <div><dt>Now</dt><dd>Manipulation on <a href="#walkie">Walkie</a>, EIC Chula's RoboCup@Home robot</dd></div>
+          <div><dt>Stack</dt><dd>ROS&nbsp;2 · MoveIt&nbsp;2 · ESP32 · Jetson · Next.js</dd></div>
+          <div><dt>Awards</dt><dd>4 international robotics medals and prizes</dd></div>
+          <div><dt>Open to</dt><dd>Internships in robotics, AI and web</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- Featured work -->
+    <section id="work" class="section wrap" aria-labelledby="work-title">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">What I built in 2026</h2>
+      </div>
+
+      <!-- Walkie -->
+      <article class="case reveal" id="walkie">
+        <figure class="case-media media-photo">
+          <img src="assets/img/walkie.webp" width="1000" height="1000" loading="lazy"
+               alt="Walkie, a robot with two black and white arms, a ZED stereo camera and a microphone on a tall lift column, at a robotics venue">
+          <figcaption>Walkie at a competition venue. Photo: EIC Chula.</figcaption>
+        </figure>
+        <div class="case-body">
+          <p class="meta">2026 · EIC Chula · RoboCup@Home</p>
+          <h3>Walkie: a home service robot with two arms</h3>
+          <p>
+            Walkie is the RoboCup@Home robot of EIC Chula, Chulalongkorn's student robotics club:
+            a mobile base with a lift and two OpenArm arms. I work on manipulation.
+          </p>
+          <h4>What I built</h4>
+          <ul class="built">
+            <li>MoveIt&nbsp;2 for both arms on the lift: planner configs, go-to-pose and waypoint motion, and home, pre-pose and standby states</li>
+            <li>ros2_control arm controllers with gravity compensation, mimic-joint fingers, and gripper control with grasp detection</li>
+            <li>Pick-and-place in Gazebo and Isaac Sim, with the depth camera's point cloud as MoveIt collision</li>
+            <li>URDF work (wrist camera, lift joint, mock or real hardware per arm, torque control) and CAN driver support for the <span class="nowrap">T-Motor AK45-10</span></li>
+          </ul>
+          <ul class="tags" aria-label="Technologies">
+            <li>ROS 2 Jazzy</li><li>MoveIt 2</li><li>ros2_control</li><li>Gazebo</li><li>Isaac Sim</li><li>URDF</li><li>CAN bus</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/EIC-Robocup/walkie-ros">Code<span aria-hidden="true"> ↗</span></a>
+            <a href="https://eic-robocup.github.io/walkie-ros/">Docs<span aria-hidden="true"> ↗</span></a>
+            <a href="https://eicchula.club">EIC Chula<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </div>
+      </article>
+
+      <!-- AirRaiKorDee -->
+      <article class="case reveal" id="airraikordee">
+        <figure class="case-media media-phone">
+          <img src="assets/img/airraikordee-app.webp" width="576" height="1140" loading="lazy"
+               alt="AirRaiKorDee mobile app in Thai: PM2.5 reading of 12 in the living room, air quality very good, fan on automatic at 25 percent">
+          <figcaption>The team's mobile app (UI by a teammate) showing live data from the unit.</figcaption>
+        </figure>
+        <div class="case-body">
+          <p class="meta">Nov–Dec 2026 · Embedded Systems final project · Team</p>
+          <h3>AirRaiKorDee: an air purifier that listens and looks around</h3>
+          <p>
+            A portable smart air purifier with a rotating head (camera and air outlet), a smart
+            charging dock, a Thai voice assistant, and LINE and web apps. I own the repo, led the
+            firmware for both microcontrollers and built much of the Jetson Nano gateway.
+          </p>
+          <h4>What I built</h4>
+          <ul class="built">
+            <li>Unit firmware (ESP32-S3, FreeRTOS): command queue, stop-button interrupt, PM2.5 sensor, fan PWM with tach counting on PCNT, stepper pan and servo louver, IR remote, USB JSON link with ACK and retry</li>
+            <li>On-device wake word (Edge Impulse) with an I2S microphone; the spoken command streams to the gateway</li>
+            <li>Charging-dock firmware (XIAO ESP32-C3): INA226 power monitoring and faults, and a field-test mode that survives power cuts</li>
+            <li>Gateway services on Jetson Nano (Python, MQTT): fan and mode decisions from humidity-corrected PM2.5, the Thai voice pipeline (wake word, speech-to-text, command, spoken reply), a Gemini fan loop and dust-cause photo analysis, and tools for a 24-hour field test</li>
+          </ul>
+          <div class="pipeline" role="img" aria-label="System overview: the ESP32-S3 unit talks to the Jetson Nano over USB, the ESP32-C3 charging dock talks to it over MQTT, and the Jetson sends data to Firebase for the LINE and web apps">
+            <p><span class="step"><b>ESP32-S3 unit</b></span><span class="step"><i>⇄ USB ⇄</i><b>Jetson Nano</b></span></p>
+            <p><span class="step"><b>ESP32-C3 dock</b></span><span class="step"><i>⇄ MQTT ⇄</i><b>Jetson Nano</b></span></p>
+            <p><span class="step"><b>Jetson Nano</b></span><span class="step"><i>→</i><b>Firebase</b></span><span class="step"><i>→</i><b>LINE · web app</b></span></p>
+          </div>
+          <ul class="tags" aria-label="Technologies">
+            <li>ESP32-S3</li><li>FreeRTOS</li><li>Edge Impulse</li><li>Jetson Nano</li><li>Python</li><li>MQTT</li><li>Firebase</li><li>Gemini API</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/ryu49th/airraikordee">Code<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </div>
+      </article>
+
+      <!-- Legged robots -->
+      <article class="case reveal" id="legged">
+        <figure class="case-media media-diagram">
+          <div class="flows">
+            <div class="flow">
+              <p class="flow-title">On the robot · state feed</p>
+              <ol>
+                <li class="node"><b>RealSense D455</b><span>stereo IR + IMU</span></li>
+                <li class="node hot"><b>OpenVINS VIO</b><span>Raspberry Pi 5 · Docker</span></li>
+                <li class="node hot"><b>UDP bridge</b><span>speed and covariance guards, watchdog</span></li>
+                <li class="node"><b>RL walking policy</b><span>gets base velocity + orientation</span></li>
+              </ol>
+            </div>
+            <div class="flow">
+              <p class="flow-title">In simulation · Biped_v2</p>
+              <ol>
+                <li class="node"><b>Isaac Lab</b><span>4096 parallel envs</span></li>
+                <li class="node hot"><b>Biped_v2 tasks</b><span>robot config, rewards, flat + rough terrain</span></li>
+                <li class="node hot"><b>PPO training</b><span>rsl-rl runner config</span></li>
+                <li class="node"><b>Walking policy</b><span>10-DOF velocity tracking</span></li>
+              </ol>
+            </div>
+          </div>
+          <figcaption>Orange boxes: the parts I built or integrated.</figcaption>
+        </figure>
+        <div class="case-body">
+          <p class="meta">Jun–Sep 2026 · Legged robotics</p>
+          <h3>Legged robots: state estimation and RL walking</h3>
+          <p>
+            Two projects on legged robots: giving a learned walking policy the velocity it needs from
+            a low-cost camera instead of a lidar, and training a 10-DOF biped to walk in simulation.
+          </p>
+          <h4>What I built</h4>
+          <ul class="built">
+            <li>A camera state feed: replaced a <span class="nowrap">Livox Mid-360</span> lidar and <span class="nowrap">FAST-LIO</span> with an Intel RealSense D455 running OpenVINS visual-inertial odometry on a Raspberry Pi 5 (ROS&nbsp;2 Jazzy in Docker), sending base velocity and orientation to the walking policy over UDP, with divergence guards, a watchdog and bag replay for offline testing</li>
+            <li>An Isaac Lab extension that trains PPO velocity-tracking policies for Biped_v2, a <span class="nowrap">10-DOF</span> legs-only biped, on flat and rough terrain</li>
+            <li>Lidar bring-up for terrain mapping: the Livox Mid-360 driver on a Jetson AGX Xavier, ROS&nbsp;2 Humble in Docker</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies">
+            <li>Isaac Lab</li><li>PPO</li><li>OpenVINS</li><li>RealSense D455</li><li>ROS 2</li><li>Docker</li><li>Raspberry Pi 5</li><li>Jetson</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/ryu49th/biped_v2_isaaclab">Biped_v2 Isaac Lab<span aria-hidden="true"> ↗</span></a>
+            <a href="https://github.com/ryu49th/biped_slam">Biped SLAM<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- More projects -->
+    <section id="more" class="section wrap" aria-labelledby="more-title">
+      <div class="section-head">
+        <p class="eyebrow">More projects</p>
+        <h2 id="more-title">Web, data and earlier robotics</h2>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <p class="meta">Mar 2026 · Team of 3 · Top contributor</p>
+          <h3>CowOrk</h3>
+          <p>Book co-working spaces in Bangkok: browse spaces, reserve, manage bookings, plus admin tools. Next.js front end and an Express&nbsp;5 + MongoDB API with JWT auth, rate limiting and input sanitising.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
+          <p class="links">
+            <a href="https://fe-project-68-ruok.vercel.app">Live demo<span aria-hidden="true"> ↗</span></a>
+            <a href="https://github.com/ryu49th/fe-project-68-ruok">Front end<span aria-hidden="true"> ↗</span></a>
+            <a href="https://github.com/ryu49th/be-project-68-ruok">API<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <p class="meta">Apr 2026 · Software Engineering · Team of 6</p>
+          <h3>OrangeRed</h3>
+          <p>A shop reservation platform for customers, shop owners and admins. My part: CI/CD with GitHub Actions and Docker, Playwright end-to-end tests, the shop-owner chat, responsive navigation and shop search.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>GitHub Actions</li><li>Docker</li><li>Playwright</li></ul>
+          <p class="links">
+            <a href="https://github.com/2110503-CEDT68/se-project-fe-68-2-orangered">Code<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <p class="meta">Nov–Dec 2026 · Data Science &amp; Engineering · Team</p>
+          <h3>Bangkok traffic from CCTV</h3>
+          <p>What drives traffic congestion in Bangkok? About 61,000 images from 100 city CCTV cameras, with vehicle counts from an RF-DETR detector. My part: the exploratory analysis and insights on time, weather and location, adding rainfall, districts, points of interest and PM2.5.</p>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>Jupyter</li><li>EDA</li></ul>
+          <p class="links muted">Private course repository</p>
+        </article>
+
+        <article class="card reveal">
+          <p class="meta">2025 · Full-stack + vision</p>
+          <h3>Smart Scanner</h3>
+          <p>A visual search engine for retail products: Node.js manages the data flow and short-lived Python workers run YOLOv8 detection and vector similarity to identify products from a camera feed.</p>
+          <ul class="tags"><li>YOLOv8</li><li>Node.js</li><li>React</li><li>Python</li><li>Docker</li><li>MongoDB</li></ul>
+          <p class="links">
+            <a href="https://github.com/ryu49th/SmartScannerAPP">Code<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <p class="meta">2025 · Full-stack + AI</p>
+          <h3>WorkSync</h3>
+          <p>An AI team work planner: Google Gemini matches tasks (deadlines, descriptions) to team members' skills and availability and proposes who does what.</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Gemini API</li></ul>
+          <p class="links">
+            <a href="https://github.com/ryu49th/i2cedt_project">Code<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <p class="meta">2025 · Robotics</p>
+          <h3>ROS&nbsp;2 robot arm</h3>
+          <p>A simulated arm for testing grasping: MoveIt&nbsp;2 plans collision-free trajectories and Gazebo Harmonic runs the physics, with topic-based trajectory execution checked in RViz.</p>
+          <ul class="tags"><li>ROS 2 Jazzy</li><li>MoveIt 2</li><li>Gazebo Harmonic</li><li>ros2_control</li></ul>
+          <p class="links">
+            <a href="https://github.com/ryu49th/demo_arm_ros2_control">Code<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section wrap" aria-labelledby="skills-title">
+      <div class="section-head">
+        <p class="eyebrow">Toolbox</p>
+        <h2 id="skills-title">Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3>Robotics</h3>
+          <ul class="tags"><li>ROS 2 (Jazzy, Humble)</li><li>MoveIt 2</li><li>ros2_control</li><li>URDF</li><li>Gazebo</li><li>RViz</li><li>Isaac Sim / Isaac Lab</li><li>OpenVINS</li><li>RealSense</li><li>Livox lidar</li><li>micro-ROS</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Embedded &amp; edge</h3>
+          <ul class="tags"><li>ESP32-S3 / C3</li><li>Arduino</li><li>FreeRTOS</li><li>Edge Impulse</li><li>MQTT</li><li>CAN bus</li><li>I2C / I2S / UART</li><li>Jetson Nano / AGX Xavier</li><li>Raspberry Pi 5</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>AI &amp; data</h3>
+          <ul class="tags"><li>Reinforcement learning (PPO)</li><li>YOLO</li><li>OpenCV</li><li>Gemini API</li><li>Claude API</li><li>pandas</li><li>Jupyter</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Web &amp; cloud</h3>
+          <ul class="tags"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js / Express</li><li>MongoDB</li><li>Firebase</li><li>Docker</li><li>GitHub Actions</li><li>Playwright</li><li>Vercel</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>C++</li><li>C</li><li>JavaScript / TypeScript</li><li>Java</li></ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Design &amp; making</h3>
+          <ul class="tags"><li>Fusion 360</li><li>3D printing</li><li>Linux</li><li>Git</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards" class="section wrap" aria-labelledby="awards-title">
+      <div class="section-head">
+        <p class="eyebrow">Competitions</p>
+        <h2 id="awards-title">Honors &amp; awards</h2>
+      </div>
+      <div class="awards">
+        <div class="reveal">
+          <h3 class="awards-h">International</h3>
+          <ol class="award-list">
+            <li><span class="award-what">First Prize, Mini Sumo Auto Senior</span><span class="award-where">RoboChallenge · Beijing, China · 2024</span></li>
+            <li><span class="award-what">Bronze Medal, Mini Sumo RC</span><span class="award-where">RoboChallenge · Beijing, China · 2024</span></li>
+            <li><span class="award-what">1st Runner-Up, AI Line Tracing</span><span class="award-where">World Robot League Festival · Seoul, South Korea · 2024</span></li>
+            <li><span class="award-what">Silver Medal, Mega Sumo 3 kg</span><span class="award-where">RoboChallenge · Beijing, China · 2023</span></li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <h3 class="awards-h">National</h3>
+          <ol class="award-list">
+            <li><span class="award-what">Champion, Line Tracing Vision</span><span class="award-where">Maker Robotics Challenge International Open · 2024</span></li>
+            <li><span class="award-what">Winner, Royal Trophy</span><span class="award-where">1st TO BE NUMBER ONE Youth Robotics Championship</span></li>
+            <li><span class="award-what">1st Runner-Up, Robo Rescue</span><span class="award-where">TPA-OBEC Youth Robotics Competition · 2023</span></li>
+            <li><span class="award-what">Champion, Maze Solver</span><span class="award-where">Maker Robotics Challenge · 2022</span></li>
+            <li><span class="award-what">Gold Medal</span><span class="award-where">World Robot Games Thailand Championship · 2022</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="activities reveal">
+        <h3 class="awards-h">Experience &amp; activities</h3>
+        <ul class="award-list">
+          <li><span class="award-what">Manipulation, RoboCup@Home team</span><span class="award-where">EIC Chula (Engineering Innovator Club) · 2026</span></li>
+          <li><span class="award-what">Guest speaker, basic robotics workshops</span><span class="award-where">Ratwittaya School and Ban Rom Klao 4 School · 2024</span></li>
+          <li><span class="award-what">Workshop participant</span><span class="award-where">Robotics &amp; AI Ventures (KMITL) · 2024</span></li>
+          <li><span class="award-what">Computer Science Olympiad (POSN) Camp 2</span><span class="award-where">Naresuan University · 2023</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section wrap contact" aria-labelledby="contact-title">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Let's build something.</h2>
+      <p class="lead">I'm looking for internships in robotics, AI and web development. The quickest way to reach me is LinkedIn.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/thanunnop-chukiattakul-b86715393/">Message me on LinkedIn</a>
+        <a class="btn" href="https://github.com/ryu49th">GitHub</a>
+        <a class="btn" href="https://github.com/ryu49th/ryu49th/blob/HEAD/resume.pdf">Résumé</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© <span id="year">2026</span> Thanunnop Chukiattakul</p>
+      <p>Plain HTML and CSS on GitHub Pages · <a href="https://github.com/ryu49th/ryu49th.github.io">Source</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
